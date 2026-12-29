@@ -10,6 +10,20 @@ A Python library of procedural generation utilities for RPG-related projects.
 
 Requires Python 3.11+. No runtime dependencies.
 
+## Command line
+
+After installing the package with `python -m pip install .`, run:
+
+```sh
+rpgutils names generate
+rpgutils names generate --language elvish --type person --count 3
+```
+
+By default the command prints one word using the English profile. Use
+`--type person` for first, middle and last names, and a positive `--count`
+for multiple results, one per line. See `rpgutils names generate --help` for
+the installed language profiles.
+
 ## Modules
 
 This library is actively being developed, the progress is as follows:

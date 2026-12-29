@@ -6,6 +6,12 @@ requires-python = ">=3.11"
 license = {file = "LICENSE"}
 dependencies = []
 
+[project.scripts]
+rpgutils = "rpgutils.cli.main:main"
+
+[tool.setuptools.package-data]
+"rpgutils.names.data" = ["languages/*.json", "lists/*/*.json"]
+
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["rpgutils*"]
